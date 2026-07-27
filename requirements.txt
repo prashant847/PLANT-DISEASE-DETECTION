@@ -1,0 +1,23 @@
+# ============================================================
+# Plant Disease Detection - Required Python Packages
+# ============================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+# ============================================================
+
+# Web Framework
+flask==3.0.3
+
+# Machine Learning
+tensorflow==2.17.0
+
+# Image Processing
+Pillow==10.4.0
+numpy==1.26.4
+
+# Data Science & Visualization
+matplotlib==3.9.1
+scikit-learn==1.5.1
+
+# Utilities
+werkzeug==3.0.3

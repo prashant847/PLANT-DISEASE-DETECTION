@@ -1,0 +1,23 @@
+# Dataset
+plantdoc_dataset/
+
+# Trained models
+models/
+*.keras
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
